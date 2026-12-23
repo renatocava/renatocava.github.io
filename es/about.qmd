@@ -17,7 +17,7 @@ lang: es
   <div class="td-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr))">
     <div class="td-card" style="grid-column: 1 / -1">
       <h3>Biología y estadística</h3>
-      <p>Bachiller en Ciencias con mención en Biología (Universidad Peruana Cayetano Heredia) y Magíster en Estadística Aplicada (Universidad Nacional Agraria La Molina). Desde 2019 trabaja como investigador en el <a href="https://www.innovalab.info/">Laboratorio de Innovación en Salud (InnovaLab)</a> de la Universidad Peruana Cayetano Heredia. Tiene experiencia docente en la UPC y CIBERTEC. Coautor de artículos sobre malaria, influenza y SARS-CoV-2 en <em>The Lancet Microbe</em>, <em>Communications Medicine</em>, <em>Malaria Journal</em> y <em>Frontiers in Medicine</em>.</p>
+      <p>Bachiller en Ciencias con mención en Biología (Universidad Peruana Cayetano Heredia) y Magíster en Estadística Aplicada (Universidad Nacional Agraria La Molina). Coordinador de la <a href="https://investigacion.cayetano.edu.pe/catalogo/unidad-de-ciencia-de-datos/">Unidad de Ciencia de Datos</a> del Instituto de Medicina Tropical Alexander von Humboldt (IMTAvH) de la Universidad Peruana Cayetano Heredia (UPCH) e investigador, desde 2019, en el <a href="https://www.innovalab.info/">Laboratorio de Innovación en Salud (InnovaLab)</a> de la misma universidad. Tiene experiencia docente en la UPC y CIBERTEC. Coautor de artículos sobre malaria, influenza y SARS-CoV-2 en <em>The Lancet Microbe</em>, <em>Communications Medicine</em>, <em>Malaria Journal</em> y <em>Frontiers in Medicine</em>.</p>
       <a href="publications.html">Ver publicaciones</a>
     </div>
     <div class="td-card">

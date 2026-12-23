@@ -16,7 +16,7 @@ pagetitle: "About · Tresdes"
   <div class="td-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr))">
     <div class="td-card" style="grid-column: 1 / -1">
       <h3>Biology and statistics</h3>
-      <p>Bachelor of Science in Biology (Universidad Peruana Cayetano Heredia) and Master's in Applied Statistics (Universidad Nacional Agraria La Molina). Researcher at the <a href="https://www.innovalab.info/">Health Innovation Laboratory (InnovaLab)</a> of Universidad Peruana Cayetano Heredia since 2019, with teaching experience at UPC and CIBERTEC. Co-author of articles on malaria, influenza and SARS-CoV-2 in <em>The Lancet Microbe</em>, <em>Communications Medicine</em>, <em>Malaria Journal</em> and <em>Frontiers in Medicine</em>.</p>
+      <p>Bachelor of Science in Biology (Universidad Peruana Cayetano Heredia) and Master's in Applied Statistics (Universidad Nacional Agraria La Molina). Coordinator of the <a href="https://investigacion.cayetano.edu.pe/catalogo/unidad-de-ciencia-de-datos/">Data Science Unit</a> at the Alexander von Humboldt Institute of Tropical Medicine (IMTAvH), Universidad Peruana Cayetano Heredia (UPCH), and researcher at the university's <a href="https://www.innovalab.info/">Health Innovation Laboratory (InnovaLab)</a> since 2019. Teaching experience at UPC and CIBERTEC. Co-author of articles on malaria, influenza and SARS-CoV-2 in <em>The Lancet Microbe</em>, <em>Communications Medicine</em>, <em>Malaria Journal</em> and <em>Frontiers in Medicine</em>.</p>
       <a href="publications.html">See publications</a>
     </div>
     <div class="td-card">
