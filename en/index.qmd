@@ -1,0 +1,79 @@
+---
+title: "Home"
+pagetitle: "Tresdes · Data-Driven Discovery"
+description: "BI, data management and systems implementation for health and biomedical research."
+---
+
+```{=html}
+<section class="td-hero">
+  <div class="td-section">
+    <div class="td-hero-text">
+      <span class="td-eyebrow">Data-Driven Discovery</span>
+      <h1>Reliable data for health research</h1>
+      <p>BI &amp; dashboards, data management and systems implementation for hospitals, laboratories, research groups, NGOs and universities.</p>
+      <div class="td-btns">
+        <a class="td-btn td-btn-primary" href="https://wa.me/51959219188">Book a free consultation</a>
+        <a class="td-btn td-btn-ghost" href="services.html">See services</a>
+      </div>
+    </div>
+    <div class="td-hero-mark"><img src="../assets/logo-light.svg" alt=""></div>
+  </div>
+</section>
+
+<section class="td-section">
+  <span class="td-eyebrow">What we do</span>
+  <h2>From data collection to decisions</h2>
+  <p class="td-lead">We help health and research teams collect clean data, manage it safely and turn it into answers.</p>
+  <div class="td-grid">
+    <div class="td-card">
+      <span class="td-num">1</span>
+      <h3>Data management</h3>
+      <p>Study databases and data capture that hold up to audits.</p>
+      <ul><li>REDCap and ODK projects</li><li>CRF design and data dictionaries</li><li>Data quality and data management plans (DMP)</li></ul>
+    </div>
+    <div class="td-card">
+      <span class="td-num">2</span>
+      <h3>BI &amp; dashboards</h3>
+      <p>Indicators your team can explore and trust.</p>
+      <ul><li>Power BI dashboards</li><li>R Shiny web apps</li><li>Statistical analysis in R and Python</li></ul>
+    </div>
+    <div class="td-card">
+      <span class="td-num">3</span>
+      <h3>Systems implementation</h3>
+      <p>Laboratory and biobank systems, set up and adopted.</p>
+      <ul><li>LabKey</li><li>OpenELIS</li><li>OpenSpecimen</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="td-soft">
+  <div class="td-section">
+    <span class="td-eyebrow">Tools</span>
+    <h2>Platforms we work with</h2>
+    <div class="td-tags">
+      <span class="td-tag">REDCap</span><span class="td-tag">ODK</span><span class="td-tag">LabKey</span><span class="td-tag">OpenELIS</span><span class="td-tag">OpenSpecimen</span><span class="td-tag">R Shiny</span><span class="td-tag">Power BI</span><span class="td-tag">R</span><span class="td-tag">Python</span>
+    </div>
+  </div>
+</section>
+
+<section class="td-section">
+  <span class="td-eyebrow">How we work</span>
+  <h2>A simple process</h2>
+  <div class="td-grid td-grid-4">
+    <div class="td-card"><span class="td-num">1</span><h3>Free consultation</h3><p>30 minutes to understand your study, your data and your goals.</p></div>
+    <div class="td-card"><span class="td-num">2</span><h3>Proposal</h3><p>Clear scope, timeline and deliverables.</p></div>
+    <div class="td-card"><span class="td-num">3</span><h3>Implementation</h3><p>We build, test and document with your team.</p></div>
+    <div class="td-card"><span class="td-num">4</span><h3>Training &amp; support</h3><p>Your team learns to run it on its own.</p></div>
+  </div>
+</section>
+
+<section class="td-section" style="padding-top:0">
+  <div class="td-cta">
+    <div>
+      <h2>Have a project in mind?</h2>
+      <p>We work across Peru and remotely.</p>
+    </div>
+    <a class="td-btn td-btn-primary" href="contact.html">Get in touch</a>
+  </div>
+</section>
+```

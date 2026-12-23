@@ -1,0 +1,49 @@
+<script>
+(function () {
+  var path = window.location.pathname;
+  var isEs = /\/es\//.test(path);
+  var labels = { "Home": "Inicio", "Services": "Servicios", "Projects": "Proyectos", "About": "Sobre mí", "Contact": "Contacto" };
+
+  function swap(href, from, to) {
+    return href.replace(new RegExp("(^|/)" + from + "/"), "$1" + to + "/");
+  }
+
+  var toggle = null;
+  document.querySelectorAll(".navbar a.nav-link").forEach(function (a) {
+    var t = a.querySelector(".menu-text");
+    if (t && t.textContent.trim() === "ES") { toggle = a; a.classList.add("td-lang-toggle"); }
+  });
+
+  if (isEs) {
+    document.documentElement.setAttribute("lang", "es");
+    document.querySelectorAll(".navbar a.nav-link, .navbar a.navbar-brand").forEach(function (a) {
+      if (a === toggle) return;
+      var h = a.getAttribute("href");
+      if (h && !/^https?:/.test(h)) a.setAttribute("href", swap(h, "en", "es"));
+      var t = a.querySelector(".menu-text");
+      if (t && labels[t.textContent.trim()]) t.textContent = labels[t.textContent.trim()];
+    });
+  }
+
+  if (toggle) {
+    var target = isEs ? path.replace("/es/", "/en/") : (/\/en\//.test(path) ? path.replace("/en/", "/es/") : path);
+    toggle.setAttribute("href", target);
+    var label = toggle.querySelector(".menu-text") || toggle;
+    label.textContent = isEs ? "EN" : "ES";
+    toggle.setAttribute("aria-label", isEs ? "Switch to English" : "Cambiar a español");
+    var mobile = document.createElement("a");
+    mobile.className = "td-lang-mobile";
+    mobile.href = target;
+    mobile.textContent = isEs ? "EN" : "ES";
+    mobile.setAttribute("aria-label", toggle.getAttribute("aria-label"));
+    var bar = document.querySelector(".navbar .navbar-container");
+    var burger = bar && bar.querySelector(".navbar-toggler");
+    if (bar) bar.appendChild(mobile);
+    [toggle, mobile].forEach(function (el) {
+      el.addEventListener("click", function () {
+        try { localStorage.setItem("tresdes-lang", isEs ? "en" : "es"); } catch (e) {}
+      });
+    });
+  }
+})();
+</script>

@@ -1,0 +1,80 @@
+---
+title: "Inicio"
+pagetitle: "Tresdes · Data-Driven Discovery"
+lang: es
+description: "BI, data management e implementación de sistemas para salud e investigación biomédica."
+---
+
+```{=html}
+<section class="td-hero">
+  <div class="td-section">
+    <div class="td-hero-text">
+      <span class="td-eyebrow">Data-Driven Discovery</span>
+      <h1>Datos confiables para salud e investigación</h1>
+      <p>BI y dashboards, data management e implementación de sistemas para hospitales, laboratorios, grupos de investigación, ONG y universidades.</p>
+      <div class="td-btns">
+        <a class="td-btn td-btn-primary" href="https://wa.me/51959219188">Agenda una consulta gratuita</a>
+        <a class="td-btn td-btn-ghost" href="services.html">Ver servicios</a>
+      </div>
+    </div>
+    <div class="td-hero-mark"><img src="../assets/logo-light.svg" alt=""></div>
+  </div>
+</section>
+
+<section class="td-section">
+  <span class="td-eyebrow">Qué hacemos</span>
+  <h2>De la captura de datos a las decisiones</h2>
+  <p class="td-lead">Ayudamos a equipos de salud e investigación a capturar datos limpios, gestionarlos con seguridad y convertirlos en respuestas.</p>
+  <div class="td-grid">
+    <div class="td-card">
+      <span class="td-num">1</span>
+      <h3>Data management</h3>
+      <p>Bases de datos de estudios y captura de datos que resisten una auditoría.</p>
+      <ul><li>Proyectos en REDCap y ODK</li><li>Diseño de CRF y diccionarios de datos</li><li>Calidad de datos y planes de manejo de datos (DMP)</li></ul>
+    </div>
+    <div class="td-card">
+      <span class="td-num">2</span>
+      <h3>BI y dashboards</h3>
+      <p>Indicadores que tu equipo puede explorar y en los que puede confiar.</p>
+      <ul><li>Dashboards en Power BI</li><li>Aplicaciones web en R Shiny</li><li>Análisis estadístico en R y Python</li></ul>
+    </div>
+    <div class="td-card">
+      <span class="td-num">3</span>
+      <h3>Implementación de sistemas</h3>
+      <p>Sistemas de laboratorio y biobanco, instalados y adoptados.</p>
+      <ul><li>LabKey</li><li>OpenELIS</li><li>OpenSpecimen</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="td-soft">
+  <div class="td-section">
+    <span class="td-eyebrow">Herramientas</span>
+    <h2>Plataformas con las que trabajamos</h2>
+    <div class="td-tags">
+      <span class="td-tag">REDCap</span><span class="td-tag">ODK</span><span class="td-tag">LabKey</span><span class="td-tag">OpenELIS</span><span class="td-tag">OpenSpecimen</span><span class="td-tag">R Shiny</span><span class="td-tag">Power BI</span><span class="td-tag">R</span><span class="td-tag">Python</span>
+    </div>
+  </div>
+</section>
+
+<section class="td-section">
+  <span class="td-eyebrow">Cómo trabajamos</span>
+  <h2>Un proceso simple</h2>
+  <div class="td-grid td-grid-4">
+    <div class="td-card"><span class="td-num">1</span><h3>Consulta gratuita</h3><p>30 minutos para entender tu estudio, tus datos y tus objetivos.</p></div>
+    <div class="td-card"><span class="td-num">2</span><h3>Propuesta</h3><p>Alcance, plazos y entregables claros.</p></div>
+    <div class="td-card"><span class="td-num">3</span><h3>Implementación</h3><p>Construimos, probamos y documentamos junto a tu equipo.</p></div>
+    <div class="td-card"><span class="td-num">4</span><h3>Capacitación y soporte</h3><p>Tu equipo aprende a manejarlo por su cuenta.</p></div>
+  </div>
+</section>
+
+<section class="td-section" style="padding-top:0">
+  <div class="td-cta">
+    <div>
+      <h2>¿Tienes un proyecto en mente?</h2>
+      <p>Atendemos en todo el Perú y de forma remota.</p>
+    </div>
+    <a class="td-btn td-btn-primary" href="contact.html">Contáctanos</a>
+  </div>
+</section>
+```

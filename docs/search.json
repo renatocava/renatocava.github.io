@@ -1,0 +1,65 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Tresdes",
+    "section": "",
+    "text": "Tresdes\n  Data-Driven Discovery\n  \n    English\n    Español"
+  },
+  {
+    "objectID": "es/index.html",
+    "href": "es/index.html",
+    "title": "Inicio",
+    "section": "",
+    "text": "Data-Driven Discovery\n      Datos confiables para salud e investigación\n      BI y dashboards, data management e implementación de sistemas para hospitales, laboratorios, grupos de investigación, ONG y universidades.\n      \n        Agenda una consulta gratuita\n        Ver servicios\n      \n    \n    \n  \n\n\n\n  Qué hacemos\n  De la captura de datos a las decisiones\n  Ayudamos a equipos de salud e investigación a capturar datos limpios, gestionarlos con seguridad y convertirlos en respuestas.\n  \n    \n      1\n      Data management\n      Bases de datos de estudios y captura de datos que resisten una auditoría.\n      Proyectos en REDCap y ODKDiseño de CRF y diccionarios de datosCalidad de datos y planes de manejo de datos (DMP)\n    \n    \n      2\n      BI y dashboards\n      Indicadores que tu equipo puede explorar y en los que puede confiar.\n      Dashboards en Power BIAplicaciones web en R ShinyAnálisis estadístico en R y Python\n    \n    \n      3\n      Implementación de sistemas\n      Sistemas de laboratorio y biobanco, instalados y adoptados.\n      LabKeyOpenELISOpenSpecimen\n    \n  \n\n\n\n  \n    Herramientas\n    Plataformas con las que trabajamos\n    \n      REDCapODKLabKeyOpenELISOpenSpecimenR ShinyPower BIRPython\n    \n  \n\n\n\n  Cómo trabajamos\n  Un proceso simple\n  \n    1Consulta gratuita30 minutos para entender tu estudio, tus datos y tus objetivos.\n    2PropuestaAlcance, plazos y entregables claros.\n    3ImplementaciónConstruimos, probamos y documentamos junto a tu equipo.\n    4Capacitación y soporteTu equipo aprende a manejarlo por su cuenta.\n  \n\n\n\n  \n    \n      ¿Tienes un proyecto en mente?\n      Atendemos en todo el Perú y de forma remota.\n    \n    Contáctanos"
+  },
+  {
+    "objectID": "es/about.html",
+    "href": "es/about.html",
+    "title": "Sobre mí",
+    "section": "",
+    "text": "Sobre mí\n    Renato Cava\n    Fundador de Tresdes. Consultor en data management, BI y sistemas de información en salud.\n  \n\n\n\n  \n    \n    \n      Tresdes\n      Fundada en 2018. El nombre significa Data-Driven Discovery: ayudar a equipos de salud e investigación a encontrar respuestas en datos confiables.\n    \n    \n      Herramientas\n      \n        REDCapODKLabKeyOpenELISOpenSpecimenR ShinyPower BIRPython\n      \n    \n  \n  \n    LinkedIn\n    GitHub"
+  },
+  {
+    "objectID": "en/index.html",
+    "href": "en/index.html",
+    "title": "Home",
+    "section": "",
+    "text": "Data-Driven Discovery\n      Reliable data for health research\n      BI & dashboards, data management and systems implementation for hospitals, laboratories, research groups, NGOs and universities.\n      \n        Book a free consultation\n        See services\n      \n    \n    \n  \n\n\n\n  What we do\n  From data collection to decisions\n  We help health and research teams collect clean data, manage it safely and turn it into answers.\n  \n    \n      1\n      Data management\n      Study databases and data capture that hold up to audits.\n      REDCap and ODK projectsCRF design and data dictionariesData quality and data management plans (DMP)\n    \n    \n      2\n      BI & dashboards\n      Indicators your team can explore and trust.\n      Power BI dashboardsR Shiny web appsStatistical analysis in R and Python\n    \n    \n      3\n      Systems implementation\n      Laboratory and biobank systems, set up and adopted.\n      LabKeyOpenELISOpenSpecimen\n    \n  \n\n\n\n  \n    Tools\n    Platforms we work with\n    \n      REDCapODKLabKeyOpenELISOpenSpecimenR ShinyPower BIRPython\n    \n  \n\n\n\n  How we work\n  A simple process\n  \n    1Free consultation30 minutes to understand your study, your data and your goals.\n    2ProposalClear scope, timeline and deliverables.\n    3ImplementationWe build, test and document with your team.\n    4Training & supportYour team learns to run it on its own.\n  \n\n\n\n  \n    \n      Have a project in mind?\n      We work across Peru and remotely.\n    \n    Get in touch"
+  },
+  {
+    "objectID": "en/about.html",
+    "href": "en/about.html",
+    "title": "About",
+    "section": "",
+    "text": "About\n    Renato Cava\n    Founder of Tresdes. Data management, BI and health information systems consultant.\n  \n\n\n\n  \n    \n    \n      Tresdes\n      Founded in 2018. The name stands for Data-Driven Discovery: helping health and research teams find answers in reliable data.\n    \n    \n      Tools\n      \n        REDCapODKLabKeyOpenELISOpenSpecimenR ShinyPower BIRPython\n      \n    \n  \n  \n    LinkedIn\n    GitHub"
+  },
+  {
+    "objectID": "en/contact.html",
+    "href": "en/contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Contact\n    Let's talk about your project\n    The first 30-minute consultation is free. We work across Peru and remotely.\n  \n\n\n\n  \n    \n      WhatsApp\n      The fastest way to reach us.\n      +51 959 219 188\n    \n    \n      LinkedIn\n      Send a message or connect.\n      linkedin.com/in/renato-cava\n    \n    \n      GitHub\n      Code and open projects.\n      github.com/renatocava"
+  },
+  {
+    "objectID": "en/services.html",
+    "href": "en/services.html",
+    "title": "Services",
+    "section": "",
+    "text": "Services\n    What we can do for your team\n    Each service can be hired on its own or combined into one project.\n  \n\n\n\n  \n    \n      REDCap · ODK\n      Data management for clinical and observational studies\n      REDCap project setup and instrumentsCRF design and data dictionariesValidation rules, branching logic and data quality checksData management plans (DMP), including NIH DMS plans\n    \n    \n      ODK\n      Field data collection\n      Mobile forms that work offlineGPS, photos and signaturesValidation and skip logicSync to your own server\n    \n    \n      Power BI · R Shiny\n      BI & interactive dashboards\n      Health and study indicatorsCustom R Shiny web appsPower BI reports for managementAutomated data pipelines\n    \n    \n      LabKey\n      Centralized laboratory data\n      Assays, samples and results in one placeAccess control and audit trailIntegration with study data\n    \n    \n      OpenELIS\n      Laboratory information system\n      Orders, results, validation and reportsConfiguration for your tests and workflowsStaff training\n    \n    \n      OpenSpecimen\n      Biobanking with full traceability\n      Sample collection, processing and aliquotsFreezer and box storage mapsChain of custody and requests\n    \n    \n      R · Python\n      Statistical analysis\n      Analysis plans and reproducible reportsTables and figures for publications\n    \n  \n\n\n\n  \n    Not sure what you need?Start with a free 30-minute consultation.\n    Message us on WhatsApp"
+  },
+  {
+    "objectID": "es/contact.html",
+    "href": "es/contact.html",
+    "title": "Contacto",
+    "section": "",
+    "text": "Contacto\n    Conversemos sobre tu proyecto\n    La primera consulta de 30 minutos es gratuita. Atendemos en todo el Perú y de forma remota.\n  \n\n\n\n  \n    \n      WhatsApp\n      La forma más rápida de contactarnos.\n      +51 959 219 188\n    \n    \n      LinkedIn\n      Envía un mensaje o conecta.\n      linkedin.com/in/renato-cava\n    \n    \n      GitHub\n      Código y proyectos abiertos.\n      github.com/renatocava"
+  },
+  {
+    "objectID": "es/services.html",
+    "href": "es/services.html",
+    "title": "Servicios",
+    "section": "",
+    "text": "Servicios\n    Lo que podemos hacer por tu equipo\n    Cada servicio se puede contratar por separado o combinado en un solo proyecto.\n  \n\n\n\n  \n    \n      REDCap · ODK\n      Data management para estudios clínicos y observacionales\n      Configuración de proyectos e instrumentos en REDCapDiseño de CRF y diccionarios de datosReglas de validación, lógica de ramificación y control de calidadPlanes de manejo de datos (DMP), incluidos los DMS del NIH\n    \n    \n      ODK\n      Captura de datos en campo\n      Formularios móviles que funcionan sin internetGPS, fotos y firmasValidaciones y saltosSincronización con tu propio servidor\n    \n    \n      Power BI · R Shiny\n      BI y dashboards interactivos\n      Indicadores de salud y de estudiosAplicaciones web a medida en R ShinyReportes en Power BI para gestiónFlujos de datos automatizados\n    \n    \n      LabKey\n      Datos de laboratorio centralizados\n      Ensayos, muestras y resultados en un solo lugarControl de acceso y registro de auditoríaIntegración con los datos del estudio\n    \n    \n      OpenELIS\n      Sistema de información de laboratorio\n      Órdenes, resultados, validación y reportesConfiguración de tus pruebas y flujos de trabajoCapacitación del personal\n    \n    \n      OpenSpecimen\n      Biobancos con trazabilidad completa\n      Colección, procesamiento y alícuotas de muestrasMapas de congeladores y cajasCadena de custodia y solicitudes\n    \n    \n      R · Python\n      Análisis estadístico\n      Planes de análisis y reportes reproduciblesTablas y figuras para publicaciones\n    \n  \n\n\n\n  \n    ¿No sabes qué necesitas?Empieza con una consulta gratuita de 30 minutos.\n    Escríbenos por WhatsApp"
+  }
+]

@@ -1,0 +1,73 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - assets/
+    - .nojekyll
+  # "Projects" está oculta hasta completar sus tarjetas: para publicarla,
+  # borra las dos líneas con "!" y descomenta "Projects" en el navbar.
+  render:
+    - "*.qmd"
+    - "en/*.qmd"
+    - "es/*.qmd"
+    - "!en/projects.qmd"
+    - "!es/projects.qmd"
+
+website:
+  title: "Tresdes"
+  description: "Data-Driven Discovery: BI, data management and systems implementation for health research."
+  favicon: assets/logo.svg
+  site-url: https://renatocava.github.io
+  open-graph: true
+  page-navigation: false
+  navbar:
+    logo: assets/logo.svg
+    logo-alt: "Tresdes"
+    title: "Tresdes"
+    left:
+      - text: "Home"
+        href: en/index.qmd
+      - text: "Services"
+        href: en/services.qmd
+      # - text: "Projects"
+      #   href: en/projects.qmd
+      - text: "About"
+        href: en/about.qmd
+      - text: "Contact"
+        href: en/contact.qmd
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/renato-cava/
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/renatocava
+        aria-label: GitHub
+      - icon: whatsapp
+        href: https://wa.me/51959219188
+        aria-label: WhatsApp
+      - text: "ES"
+        href: es/index.qmd
+        aria-label: "Cambiar a español"
+  page-footer:
+    left: "© 2026 Tresdes · Data-Driven Discovery"
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/renato-cava/
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/renatocava
+        aria-label: GitHub
+      - icon: whatsapp
+        href: https://wa.me/51959219188
+        aria-label: WhatsApp
+
+format:
+  html:
+    theme:
+      - cosmo
+      - assets/styles.scss
+    toc: false
+    page-layout: full
+    title-block-banner: false
+    include-after-body: assets/lang.html
+    smooth-scroll: true

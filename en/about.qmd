@@ -1,0 +1,39 @@
+---
+title: "About"
+pagetitle: "About · Tresdes"
+---
+
+```{=html}
+<section class="td-page-head">
+  <div class="td-section">
+    <span class="td-eyebrow">About</span>
+    <h1>Renato Cava</h1>
+    <p>Founder of Tresdes. Data management, BI and health information systems consultant.</p>
+  </div>
+</section>
+
+<section class="td-section">
+  <div class="td-grid">
+    <!-- EDIT: write your bio here (then remove these comment marks)
+    <div class="td-card" style="grid-column: 1 / -1">
+      <h3>[Short bio]</h3>
+      <p>[Education, years of experience and the kind of institutions you have worked with.]</p>
+    </div>
+    -->
+    <div class="td-card">
+      <h3>Tresdes</h3>
+      <p>Founded in 2018. The name stands for <strong>Data-Driven Discovery</strong>: helping health and research teams find answers in reliable data.</p>
+    </div>
+    <div class="td-card">
+      <h3>Tools</h3>
+      <div class="td-tags" style="margin-top:0.5rem">
+        <span class="td-tag">REDCap</span><span class="td-tag">ODK</span><span class="td-tag">LabKey</span><span class="td-tag">OpenELIS</span><span class="td-tag">OpenSpecimen</span><span class="td-tag">R Shiny</span><span class="td-tag">Power BI</span><span class="td-tag">R</span><span class="td-tag">Python</span>
+      </div>
+    </div>
+  </div>
+  <div class="td-btns">
+    <a class="td-btn td-btn-dark" href="https://www.linkedin.com/in/renato-cava/">LinkedIn</a>
+    <a class="td-btn td-btn-dark" href="https://github.com/renatocava">GitHub</a>
+  </div>
+</section>
+```

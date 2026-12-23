@@ -1,0 +1,35 @@
+---
+title: "Contacto"
+pagetitle: "Contacto · Tresdes"
+lang: es
+---
+
+```{=html}
+<section class="td-page-head">
+  <div class="td-section">
+    <span class="td-eyebrow">Contacto</span>
+    <h1>Conversemos sobre tu proyecto</h1>
+    <p>La primera consulta de 30 minutos es gratuita. Atendemos en todo el Perú y de forma remota.</p>
+  </div>
+</section>
+
+<section class="td-section td-contact">
+  <div class="td-grid">
+    <div class="td-card">
+      <h3>WhatsApp</h3>
+      <p>La forma más rápida de contactarnos.</p>
+      <a class="td-btn td-btn-primary" href="https://wa.me/51959219188">+51 959 219 188</a>
+    </div>
+    <div class="td-card">
+      <h3>LinkedIn</h3>
+      <p>Envía un mensaje o conecta.</p>
+      <a href="https://www.linkedin.com/in/renato-cava/">linkedin.com/in/renato-cava</a>
+    </div>
+    <div class="td-card">
+      <h3>GitHub</h3>
+      <p>Código y proyectos abiertos.</p>
+      <a href="https://github.com/renatocava">github.com/renatocava</a>
+    </div>
+  </div>
+</section>
+```

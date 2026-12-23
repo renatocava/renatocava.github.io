@@ -1,0 +1,42 @@
+---
+title: "Proyectos"
+pagetitle: "Proyectos · Tresdes"
+lang: es
+---
+
+```{=html}
+<section class="td-page-head">
+  <div class="td-section">
+    <span class="td-eyebrow">Proyectos</span>
+    <h1>Trabajos seleccionados</h1>
+    <p>Algunos ejemplos de lo que hemos construido. Los datos de los clientes se mantienen anónimos.</p>
+  </div>
+</section>
+
+<section class="td-section">
+  <div class="td-grid">
+    <!-- EDITAR: reemplaza cada tarjeta con un proyecto real -->
+    <div class="td-card td-placeholder">
+      <span class="td-eyebrow">[HERRAMIENTA]</span>
+      <h3>[Título del proyecto]</h3>
+      <p>[Tipo de cliente, p. ej. grupo de investigación universitario]</p>
+      <p>[Qué construiste y qué resultado tuvo, en una o dos líneas]</p>
+    </div>
+    <div class="td-card td-placeholder">
+      <span class="td-eyebrow">[HERRAMIENTA]</span>
+      <h3>[Título del proyecto]</h3>
+      <p>[Tipo de cliente]</p>
+      <p>[Qué construiste y qué resultado tuvo]</p>
+    </div>
+    <div class="td-card td-placeholder">
+      <span class="td-eyebrow">[HERRAMIENTA]</span>
+      <h3>[Título del proyecto]</h3>
+      <p>[Tipo de cliente]</p>
+      <p>[Qué construiste y qué resultado tuvo]</p>
+    </div>
+  </div>
+  <div class="td-btns">
+    <a class="td-btn td-btn-dark" href="https://github.com/renatocava">Ver código en GitHub</a>
+  </div>
+</section>
+```

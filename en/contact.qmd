@@ -1,0 +1,34 @@
+---
+title: "Contact"
+pagetitle: "Contact · Tresdes"
+---
+
+```{=html}
+<section class="td-page-head">
+  <div class="td-section">
+    <span class="td-eyebrow">Contact</span>
+    <h1>Let's talk about your project</h1>
+    <p>The first 30-minute consultation is free. We work across Peru and remotely.</p>
+  </div>
+</section>
+
+<section class="td-section td-contact">
+  <div class="td-grid">
+    <div class="td-card">
+      <h3>WhatsApp</h3>
+      <p>The fastest way to reach us.</p>
+      <a class="td-btn td-btn-primary" href="https://wa.me/51959219188">+51 959 219 188</a>
+    </div>
+    <div class="td-card">
+      <h3>LinkedIn</h3>
+      <p>Send a message or connect.</p>
+      <a href="https://www.linkedin.com/in/renato-cava/">linkedin.com/in/renato-cava</a>
+    </div>
+    <div class="td-card">
+      <h3>GitHub</h3>
+      <p>Code and open projects.</p>
+      <a href="https://github.com/renatocava">github.com/renatocava</a>
+    </div>
+  </div>
+</section>
+```

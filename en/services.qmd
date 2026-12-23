@@ -1,0 +1,62 @@
+---
+title: "Services"
+pagetitle: "Services · Tresdes"
+description: "Data management, BI dashboards and laboratory systems for health research."
+---
+
+```{=html}
+<section class="td-page-head">
+  <div class="td-section">
+    <span class="td-eyebrow">Services</span>
+    <h1>What we can do for your team</h1>
+    <p>Each service can be hired on its own or combined into one project.</p>
+  </div>
+</section>
+
+<section class="td-section">
+  <div class="td-grid">
+    <div class="td-card">
+      <span class="td-eyebrow">REDCap · ODK</span>
+      <h3>Data management for clinical and observational studies</h3>
+      <ul><li>REDCap project setup and instruments</li><li>CRF design and data dictionaries</li><li>Validation rules, branching logic and data quality checks</li><li>Data management plans (DMP), including NIH DMS plans</li></ul>
+    </div>
+    <div class="td-card">
+      <span class="td-eyebrow">ODK</span>
+      <h3>Field data collection</h3>
+      <ul><li>Mobile forms that work offline</li><li>GPS, photos and signatures</li><li>Validation and skip logic</li><li>Sync to your own server</li></ul>
+    </div>
+    <div class="td-card">
+      <span class="td-eyebrow">Power BI · R Shiny</span>
+      <h3>BI &amp; interactive dashboards</h3>
+      <ul><li>Health and study indicators</li><li>Custom R Shiny web apps</li><li>Power BI reports for management</li><li>Automated data pipelines</li></ul>
+    </div>
+    <div class="td-card">
+      <span class="td-eyebrow">LabKey</span>
+      <h3>Centralized laboratory data</h3>
+      <ul><li>Assays, samples and results in one place</li><li>Access control and audit trail</li><li>Integration with study data</li></ul>
+    </div>
+    <div class="td-card">
+      <span class="td-eyebrow">OpenELIS</span>
+      <h3>Laboratory information system</h3>
+      <ul><li>Orders, results, validation and reports</li><li>Configuration for your tests and workflows</li><li>Staff training</li></ul>
+    </div>
+    <div class="td-card">
+      <span class="td-eyebrow">OpenSpecimen</span>
+      <h3>Biobanking with full traceability</h3>
+      <ul><li>Sample collection, processing and aliquots</li><li>Freezer and box storage maps</li><li>Chain of custody and requests</li></ul>
+    </div>
+    <div class="td-card">
+      <span class="td-eyebrow">R · Python</span>
+      <h3>Statistical analysis</h3>
+      <ul><li>Analysis plans and reproducible reports</li><li>Tables and figures for publications</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="td-section" style="padding-top:0">
+  <div class="td-cta">
+    <div><h2>Not sure what you need?</h2><p>Start with a free 30-minute consultation.</p></div>
+    <a class="td-btn td-btn-primary" href="https://wa.me/51959219188">Message us on WhatsApp</a>
+  </div>
+</section>
+```

@@ -1,0 +1,63 @@
+---
+title: "Servicios"
+pagetitle: "Servicios · Tresdes"
+lang: es
+description: "Data management, dashboards de BI y sistemas de laboratorio para investigación en salud."
+---
+
+```{=html}
+<section class="td-page-head">
+  <div class="td-section">
+    <span class="td-eyebrow">Servicios</span>
+    <h1>Lo que podemos hacer por tu equipo</h1>
+    <p>Cada servicio se puede contratar por separado o combinado en un solo proyecto.</p>
+  </div>
+</section>
+
+<section class="td-section">
+  <div class="td-grid">
+    <div class="td-card">
+      <span class="td-eyebrow">REDCap · ODK</span>
+      <h3>Data management para estudios clínicos y observacionales</h3>
+      <ul><li>Configuración de proyectos e instrumentos en REDCap</li><li>Diseño de CRF y diccionarios de datos</li><li>Reglas de validación, lógica de ramificación y control de calidad</li><li>Planes de manejo de datos (DMP), incluidos los DMS del NIH</li></ul>
+    </div>
+    <div class="td-card">
+      <span class="td-eyebrow">ODK</span>
+      <h3>Captura de datos en campo</h3>
+      <ul><li>Formularios móviles que funcionan sin internet</li><li>GPS, fotos y firmas</li><li>Validaciones y saltos</li><li>Sincronización con tu propio servidor</li></ul>
+    </div>
+    <div class="td-card">
+      <span class="td-eyebrow">Power BI · R Shiny</span>
+      <h3>BI y dashboards interactivos</h3>
+      <ul><li>Indicadores de salud y de estudios</li><li>Aplicaciones web a medida en R Shiny</li><li>Reportes en Power BI para gestión</li><li>Flujos de datos automatizados</li></ul>
+    </div>
+    <div class="td-card">
+      <span class="td-eyebrow">LabKey</span>
+      <h3>Datos de laboratorio centralizados</h3>
+      <ul><li>Ensayos, muestras y resultados en un solo lugar</li><li>Control de acceso y registro de auditoría</li><li>Integración con los datos del estudio</li></ul>
+    </div>
+    <div class="td-card">
+      <span class="td-eyebrow">OpenELIS</span>
+      <h3>Sistema de información de laboratorio</h3>
+      <ul><li>Órdenes, resultados, validación y reportes</li><li>Configuración de tus pruebas y flujos de trabajo</li><li>Capacitación del personal</li></ul>
+    </div>
+    <div class="td-card">
+      <span class="td-eyebrow">OpenSpecimen</span>
+      <h3>Biobancos con trazabilidad completa</h3>
+      <ul><li>Colección, procesamiento y alícuotas de muestras</li><li>Mapas de congeladores y cajas</li><li>Cadena de custodia y solicitudes</li></ul>
+    </div>
+    <div class="td-card">
+      <span class="td-eyebrow">R · Python</span>
+      <h3>Análisis estadístico</h3>
+      <ul><li>Planes de análisis y reportes reproducibles</li><li>Tablas y figuras para publicaciones</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="td-section" style="padding-top:0">
+  <div class="td-cta">
+    <div><h2>¿No sabes qué necesitas?</h2><p>Empieza con una consulta gratuita de 30 minutos.</p></div>
+    <a class="td-btn td-btn-primary" href="https://wa.me/51959219188">Escríbenos por WhatsApp</a>
+  </div>
+</section>
+```

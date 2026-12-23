@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Tresdes">
+<polygon points="120,96 203,144 120,192 37,144" fill="#1B5458"/>
+<polygon points="37,144 120,192 120,220 37,172" fill="#143F44"/>
+<polygon points="120,192 203,144 203,172 120,220" fill="#0E2F33"/>
+<polygon points="120,54 203,102 120,150 37,102" fill="#2A8C88"/>
+<polygon points="37,102 120,150 120,178 37,130" fill="#1E6F6F"/>
+<polygon points="120,150 203,102 203,130 120,178" fill="#175858"/>
+<polygon points="120,12 203,60 120,108 37,60" fill="#3FBFAA"/>
+<polygon points="37,60 120,108 120,136 37,88" fill="#2FA391"/>
+<polygon points="120,108 203,60 203,88 120,136" fill="#23806F"/>
+</svg>

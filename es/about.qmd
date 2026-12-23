@@ -1,0 +1,40 @@
+---
+title: "Sobre mí"
+pagetitle: "Sobre mí · Tresdes"
+lang: es
+---
+
+```{=html}
+<section class="td-page-head">
+  <div class="td-section">
+    <span class="td-eyebrow">Sobre mí</span>
+    <h1>Renato Cava</h1>
+    <p>Fundador de Tresdes. Consultor en data management, BI y sistemas de información en salud.</p>
+  </div>
+</section>
+
+<section class="td-section">
+  <div class="td-grid">
+    <!-- EDITAR: escribe tu biografía aquí (y quita estas marcas de comentario)
+    <div class="td-card" style="grid-column: 1 / -1">
+      <h3>[Biografía corta]</h3>
+      <p>[Formación, años de experiencia y el tipo de instituciones con las que has trabajado.]</p>
+    </div>
+    -->
+    <div class="td-card">
+      <h3>Tresdes</h3>
+      <p>Fundada en 2018. El nombre significa <strong>Data-Driven Discovery</strong>: ayudar a equipos de salud e investigación a encontrar respuestas en datos confiables.</p>
+    </div>
+    <div class="td-card">
+      <h3>Herramientas</h3>
+      <div class="td-tags" style="margin-top:0.5rem">
+        <span class="td-tag">REDCap</span><span class="td-tag">ODK</span><span class="td-tag">LabKey</span><span class="td-tag">OpenELIS</span><span class="td-tag">OpenSpecimen</span><span class="td-tag">R Shiny</span><span class="td-tag">Power BI</span><span class="td-tag">R</span><span class="td-tag">Python</span>
+      </div>
+    </div>
+  </div>
+  <div class="td-btns">
+    <a class="td-btn td-btn-dark" href="https://www.linkedin.com/in/renato-cava/">LinkedIn</a>
+    <a class="td-btn td-btn-dark" href="https://github.com/renatocava">GitHub</a>
+  </div>
+</section>
+```

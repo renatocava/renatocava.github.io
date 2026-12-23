@@ -1,0 +1,41 @@
+---
+title: "Projects"
+pagetitle: "Projects · Tresdes"
+---
+
+```{=html}
+<section class="td-page-head">
+  <div class="td-section">
+    <span class="td-eyebrow">Projects</span>
+    <h1>Selected work</h1>
+    <p>A few examples of what we have built. Client details are kept anonymous.</p>
+  </div>
+</section>
+
+<section class="td-section">
+  <div class="td-grid">
+    <!-- EDIT: replace each card with a real project -->
+    <div class="td-card td-placeholder">
+      <span class="td-eyebrow">[TOOL]</span>
+      <h3>[Project title]</h3>
+      <p>[Type of client, e.g. university research group]</p>
+      <p>[What you built and the result, in one or two lines]</p>
+    </div>
+    <div class="td-card td-placeholder">
+      <span class="td-eyebrow">[TOOL]</span>
+      <h3>[Project title]</h3>
+      <p>[Type of client]</p>
+      <p>[What you built and the result]</p>
+    </div>
+    <div class="td-card td-placeholder">
+      <span class="td-eyebrow">[TOOL]</span>
+      <h3>[Project title]</h3>
+      <p>[Type of client]</p>
+      <p>[What you built and the result]</p>
+    </div>
+  </div>
+  <div class="td-btns">
+    <a class="td-btn td-btn-dark" href="https://github.com/renatocava">See code on GitHub</a>
+  </div>
+</section>
+```

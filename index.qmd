@@ -1,0 +1,26 @@
+---
+title: "Tresdes"
+pagetitle: "Tresdes · Data-Driven Discovery"
+---
+
+```{=html}
+<script>
+(function () {
+  var pref = null;
+  try { pref = localStorage.getItem("tresdes-lang"); } catch (e) {}
+  if (!pref) {
+    var nav = (navigator.language || "en").toLowerCase();
+    pref = nav.indexOf("es") === 0 ? "es" : "en";
+  }
+  window.location.replace(pref + "/index.html");
+})();
+</script>
+<div class="td-section" style="text-align:center">
+  <h1>Tresdes</h1>
+  <p class="td-lead" style="margin:0 auto">Data-Driven Discovery</p>
+  <div class="td-btns" style="justify-content:center">
+    <a class="td-btn td-btn-dark" href="en/index.html">English</a>
+    <a class="td-btn td-btn-dark" href="es/index.html">Español</a>
+  </div>
+</div>
+```
