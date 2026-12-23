@@ -2,7 +2,7 @@
 (function () {
   var path = window.location.pathname;
   var isEs = /\/es\//.test(path);
-  var labels = { "Home": "Inicio", "Services": "Servicios", "Projects": "Proyectos", "About": "Sobre mí", "Contact": "Contacto" };
+  var labels = { "Home": "Inicio", "Services": "Servicios", "Projects": "Proyectos", "Publications": "Publicaciones", "About": "Sobre mí", "Contact": "Contacto" };
 
   function swap(href, from, to) {
     return href.replace(new RegExp("(^|/)" + from + "/"), "$1" + to + "/");

@@ -19,7 +19,7 @@ must have a page with the same file name in `es/`.
 ## Edit
 
 - Text: edit the `.qmd` files in `en/` and `es/`.
-- Fill in the placeholders in `[brackets]` in `projects.qmd` and `about.qmd` (both languages).
+- Fill in the placeholders in `[brackets]` in `projects.qmd` (both languages), then enable the page in `_quarto.yml`.
 - Colours and fonts: `assets/styles.scss`.
 
 Then render:

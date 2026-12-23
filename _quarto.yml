@@ -31,6 +31,8 @@ website:
         href: en/services.qmd
       # - text: "Projects"
       #   href: en/projects.qmd
+      - text: "Publications"
+        href: en/publications.qmd
       - text: "About"
         href: en/about.qmd
       - text: "Contact"

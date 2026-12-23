@@ -7,18 +7,25 @@
     "text": "Tresdes\n  Data-Driven Discovery\n  \n    English\n    Español"
   },
   {
-    "objectID": "es/index.html",
-    "href": "es/index.html",
-    "title": "Inicio",
+    "objectID": "es/publications.html",
+    "href": "es/publications.html",
+    "title": "Publicaciones",
     "section": "",
-    "text": "Data-Driven Discovery\n      Datos confiables para salud e investigación\n      BI y dashboards, data management e implementación de sistemas para hospitales, laboratorios, grupos de investigación, ONG y universidades.\n      \n        Agenda una consulta gratuita\n        Ver servicios\n      \n    \n    \n  \n\n\n\n  Qué hacemos\n  De la captura de datos a las decisiones\n  Ayudamos a equipos de salud e investigación a capturar datos limpios, gestionarlos con seguridad y convertirlos en respuestas.\n  \n    \n      1\n      Data management\n      Bases de datos de estudios y captura de datos que resisten una auditoría.\n      Proyectos en REDCap y ODKDiseño de CRF y diccionarios de datosCalidad de datos y planes de manejo de datos (DMP)\n    \n    \n      2\n      BI y dashboards\n      Indicadores que tu equipo puede explorar y en los que puede confiar.\n      Dashboards en Power BIAplicaciones web en R ShinyAnálisis estadístico en R y Python\n    \n    \n      3\n      Implementación de sistemas\n      Sistemas de laboratorio y biobanco, instalados y adoptados.\n      LabKeyOpenELISOpenSpecimen\n    \n  \n\n\n\n  \n    Herramientas\n    Plataformas con las que trabajamos\n    \n      REDCapODKLabKeyOpenELISOpenSpecimenR ShinyPower BIRPython\n    \n  \n\n\n\n  Cómo trabajamos\n  Un proceso simple\n  \n    1Consulta gratuita30 minutos para entender tu estudio, tus datos y tus objetivos.\n    2PropuestaAlcance, plazos y entregables claros.\n    3ImplementaciónConstruimos, probamos y documentamos junto a tu equipo.\n    4Capacitación y soporteTu equipo aprende a manejarlo por su cuenta.\n  \n\n\n\n  \n    \n      ¿Tienes un proyecto en mente?\n      Atendemos en todo el Perú y de forma remota.\n    \n    Contáctanos"
+    "text": "Publicaciones\n    Publicaciones científicas\n    Artículos revisados por pares sobre malaria, influenza y SARS-CoV-2 en los que Renato Cava es coautor.\n  \n\n\n\n  \n    \n      Malaria Journal · 2026\n      Associations between weather and Plasmodium vivax malaria in an Amazonian elimination setting: a distributed lag analysis from 2017 to 2024\n      Barratt Heitmann G, Wu X, Nguyen AT, … Cava R, … et al.\n      Malaria Journal, 25, 325. doi.org/10.1186/s12936-026-06010-y\n    \n    \n      Communications Medicine · 2026\n      Genomic epidemiology of SARS-CoV-2 in Peru from 2020 to 2024\n      Sobkowiak B, Langdon A, Romero PE, … Cava Miller R, … et al.\n      Communications Medicine, 6, 22. doi.org/10.1038/s43856-025-01273-z\n    \n    \n      The Lancet Microbe · 2024\n      Influenza incidence, lineages, and vaccine effectiveness estimates in Lima, Peru, 2023\n      Acevedo-Rodriguez JG, Zamudio C, Kojima N, … Cava R, … et al.\n      The Lancet Microbe, 5(4), e308–e309. doi.org/10.1016/s2666-5247(23)00392-0\n    \n    \n      Frontiers in Medicine · 2021\n      Time-Varying Effects of Meteorological Variables on Malaria Epidemiology in the Context of Interrupted Control Efforts in the Amazon Rainforest, 2000–2017\n      Carrasco-Escobar G, Qquellon J, Villa D, Cava R, et al.\n      Frontiers in Medicine, 8, 721515. doi.org/10.3389/fmed.2021.721515\n    \n  \n  \n    Lista completa en ORCID"
   },
   {
-    "objectID": "es/about.html",
-    "href": "es/about.html",
-    "title": "Sobre mí",
+    "objectID": "es/contact.html",
+    "href": "es/contact.html",
+    "title": "Contacto",
     "section": "",
-    "text": "Sobre mí\n    Renato Cava\n    Fundador de Tresdes. Consultor en data management, BI y sistemas de información en salud.\n  \n\n\n\n  \n    \n    \n      Tresdes\n      Fundada en 2018. El nombre significa Data-Driven Discovery: ayudar a equipos de salud e investigación a encontrar respuestas en datos confiables.\n    \n    \n      Herramientas\n      \n        REDCapODKLabKeyOpenELISOpenSpecimenR ShinyPower BIRPython\n      \n    \n  \n  \n    LinkedIn\n    GitHub"
+    "text": "Contacto\n    Conversemos sobre tu proyecto\n    La primera consulta de 30 minutos es gratuita. Atendemos en todo el Perú y de forma remota.\n  \n\n\n\n  \n    \n      WhatsApp\n      La forma más rápida de contactarnos.\n      +51 959 219 188\n    \n    \n      LinkedIn\n      Envía un mensaje o conecta.\n      linkedin.com/in/renato-cava\n    \n    \n      GitHub\n      Código y proyectos abiertos.\n      github.com/renatocava"
+  },
+  {
+    "objectID": "en/services.html",
+    "href": "en/services.html",
+    "title": "Services",
+    "section": "",
+    "text": "Services\n    What we can do for your team\n    Each service can be hired on its own or combined into one project.\n  \n\n\n\n  \n    \n      REDCap · ODK\n      Data management for clinical and observational studies\n      REDCap project setup and instrumentsCRF design and data dictionariesValidation rules, branching logic and data quality checksData management plans (DMP), including NIH DMS plans\n    \n    \n      ODK\n      Field data collection\n      Mobile forms that work offlineGPS, photos and signaturesValidation and skip logicSync to your own server\n    \n    \n      Power BI · R Shiny\n      BI & interactive dashboards\n      Health and study indicatorsCustom R Shiny web appsPower BI reports for managementAutomated data pipelines\n    \n    \n      LabKey\n      Centralized laboratory data\n      Assays, samples and results in one placeAccess control and audit trailIntegration with study data\n    \n    \n      OpenELIS\n      Laboratory information system\n      Orders, results, validation and reportsConfiguration for your tests and workflowsStaff training\n    \n    \n      OpenSpecimen\n      Biobanking with full traceability\n      Sample collection, processing and aliquotsFreezer and box storage mapsChain of custody and requests\n    \n    \n      R · Python\n      Statistical analysis\n      Analysis plans and reproducible reportsTables and figures for publications\n    \n  \n\n\n\n  \n    Not sure what you need?Start with a free 30-minute consultation.\n    Message us on WhatsApp"
   },
   {
     "objectID": "en/index.html",
@@ -32,7 +39,7 @@
     "href": "en/about.html",
     "title": "About",
     "section": "",
-    "text": "About\n    Renato Cava\n    Founder of Tresdes. Data management, BI and health information systems consultant.\n  \n\n\n\n  \n    \n    \n      Tresdes\n      Founded in 2018. The name stands for Data-Driven Discovery: helping health and research teams find answers in reliable data.\n    \n    \n      Tools\n      \n        REDCapODKLabKeyOpenELISOpenSpecimenR ShinyPower BIRPython\n      \n    \n  \n  \n    LinkedIn\n    GitHub"
+    "text": "About\n    Renato Cava\n    Founder of Tresdes. Data management, BI and health information systems consultant.\n  \n\n\n\n  \n    \n      Biology and statistics\n      Bachelor of Science in Biology (Universidad Peruana Cayetano Heredia) and Master's in Applied Statistics (Universidad Nacional Agraria La Molina). Experience as a researcher at the Health Innovation Laboratory of Universidad Peruana Cayetano Heredia and as a lecturer at UPC and CIBERTEC. Co-author of articles on malaria, influenza and SARS-CoV-2 in The Lancet Microbe, Communications Medicine, Malaria Journal and Frontiers in Medicine.\n      See publications\n    \n    \n      Tresdes\n      Founded in 2018. The name stands for Data-Driven Discovery: helping health and research teams find answers in reliable data.\n    \n    \n      Tools\n      \n        REDCapODKLabKeyOpenELISOpenSpecimenR ShinyPower BIRPython\n      \n    \n  \n  \n    LinkedIn\n    GitHub\n    ORCID"
   },
   {
     "objectID": "en/contact.html",
@@ -42,18 +49,25 @@
     "text": "Contact\n    Let's talk about your project\n    The first 30-minute consultation is free. We work across Peru and remotely.\n  \n\n\n\n  \n    \n      WhatsApp\n      The fastest way to reach us.\n      +51 959 219 188\n    \n    \n      LinkedIn\n      Send a message or connect.\n      linkedin.com/in/renato-cava\n    \n    \n      GitHub\n      Code and open projects.\n      github.com/renatocava"
   },
   {
-    "objectID": "en/services.html",
-    "href": "en/services.html",
-    "title": "Services",
+    "objectID": "en/publications.html",
+    "href": "en/publications.html",
+    "title": "Publications",
     "section": "",
-    "text": "Services\n    What we can do for your team\n    Each service can be hired on its own or combined into one project.\n  \n\n\n\n  \n    \n      REDCap · ODK\n      Data management for clinical and observational studies\n      REDCap project setup and instrumentsCRF design and data dictionariesValidation rules, branching logic and data quality checksData management plans (DMP), including NIH DMS plans\n    \n    \n      ODK\n      Field data collection\n      Mobile forms that work offlineGPS, photos and signaturesValidation and skip logicSync to your own server\n    \n    \n      Power BI · R Shiny\n      BI & interactive dashboards\n      Health and study indicatorsCustom R Shiny web appsPower BI reports for managementAutomated data pipelines\n    \n    \n      LabKey\n      Centralized laboratory data\n      Assays, samples and results in one placeAccess control and audit trailIntegration with study data\n    \n    \n      OpenELIS\n      Laboratory information system\n      Orders, results, validation and reportsConfiguration for your tests and workflowsStaff training\n    \n    \n      OpenSpecimen\n      Biobanking with full traceability\n      Sample collection, processing and aliquotsFreezer and box storage mapsChain of custody and requests\n    \n    \n      R · Python\n      Statistical analysis\n      Analysis plans and reproducible reportsTables and figures for publications\n    \n  \n\n\n\n  \n    Not sure what you need?Start with a free 30-minute consultation.\n    Message us on WhatsApp"
+    "text": "Publications\n    Scientific publications\n    Peer-reviewed articles on malaria, influenza and SARS-CoV-2 that Renato Cava has co-authored.\n  \n\n\n\n  \n    \n      Malaria Journal · 2026\n      Associations between weather and Plasmodium vivax malaria in an Amazonian elimination setting: a distributed lag analysis from 2017 to 2024\n      Barratt Heitmann G, Wu X, Nguyen AT, … Cava R, … et al.\n      Malaria Journal, 25, 325. doi.org/10.1186/s12936-026-06010-y\n    \n    \n      Communications Medicine · 2026\n      Genomic epidemiology of SARS-CoV-2 in Peru from 2020 to 2024\n      Sobkowiak B, Langdon A, Romero PE, … Cava Miller R, … et al.\n      Communications Medicine, 6, 22. doi.org/10.1038/s43856-025-01273-z\n    \n    \n      The Lancet Microbe · 2024\n      Influenza incidence, lineages, and vaccine effectiveness estimates in Lima, Peru, 2023\n      Acevedo-Rodriguez JG, Zamudio C, Kojima N, … Cava R, … et al.\n      The Lancet Microbe, 5(4), e308–e309. doi.org/10.1016/s2666-5247(23)00392-0\n    \n    \n      Frontiers in Medicine · 2021\n      Time-Varying Effects of Meteorological Variables on Malaria Epidemiology in the Context of Interrupted Control Efforts in the Amazon Rainforest, 2000–2017\n      Carrasco-Escobar G, Qquellon J, Villa D, Cava R, et al.\n      Frontiers in Medicine, 8, 721515. doi.org/10.3389/fmed.2021.721515\n    \n  \n  \n    Full list on ORCID"
   },
   {
-    "objectID": "es/contact.html",
-    "href": "es/contact.html",
-    "title": "Contacto",
+    "objectID": "es/about.html",
+    "href": "es/about.html",
+    "title": "Sobre mí",
     "section": "",
-    "text": "Contacto\n    Conversemos sobre tu proyecto\n    La primera consulta de 30 minutos es gratuita. Atendemos en todo el Perú y de forma remota.\n  \n\n\n\n  \n    \n      WhatsApp\n      La forma más rápida de contactarnos.\n      +51 959 219 188\n    \n    \n      LinkedIn\n      Envía un mensaje o conecta.\n      linkedin.com/in/renato-cava\n    \n    \n      GitHub\n      Código y proyectos abiertos.\n      github.com/renatocava"
+    "text": "Sobre mí\n    Renato Cava\n    Fundador de Tresdes. Consultor en data management, BI y sistemas de información en salud.\n  \n\n\n\n  \n    \n      Biología y estadística\n      Bachiller en Ciencias con mención en Biología (Universidad Peruana Cayetano Heredia) y Magíster en Estadística Aplicada (Universidad Nacional Agraria La Molina). Experiencia en investigación en el Laboratorio de Innovación en Salud de la Universidad Peruana Cayetano Heredia y en docencia en la UPC y CIBERTEC. Coautor de artículos sobre malaria, influenza y SARS-CoV-2 en The Lancet Microbe, Communications Medicine, Malaria Journal y Frontiers in Medicine.\n      Ver publicaciones\n    \n    \n      Tresdes\n      Fundada en 2018. El nombre significa Data-Driven Discovery: ayudar a equipos de salud e investigación a encontrar respuestas en datos confiables.\n    \n    \n      Herramientas\n      \n        REDCapODKLabKeyOpenELISOpenSpecimenR ShinyPower BIRPython\n      \n    \n  \n  \n    LinkedIn\n    GitHub\n    ORCID"
+  },
+  {
+    "objectID": "es/index.html",
+    "href": "es/index.html",
+    "title": "Inicio",
+    "section": "",
+    "text": "Data-Driven Discovery\n      Datos confiables para salud e investigación\n      BI y dashboards, data management e implementación de sistemas para hospitales, laboratorios, grupos de investigación, ONG y universidades.\n      \n        Agenda una consulta gratuita\n        Ver servicios\n      \n    \n    \n  \n\n\n\n  Qué hacemos\n  De la captura de datos a las decisiones\n  Ayudamos a equipos de salud e investigación a capturar datos limpios, gestionarlos con seguridad y convertirlos en respuestas.\n  \n    \n      1\n      Data management\n      Bases de datos de estudios y captura de datos que resisten una auditoría.\n      Proyectos en REDCap y ODKDiseño de CRF y diccionarios de datosCalidad de datos y planes de manejo de datos (DMP)\n    \n    \n      2\n      BI y dashboards\n      Indicadores que tu equipo puede explorar y en los que puede confiar.\n      Dashboards en Power BIAplicaciones web en R ShinyAnálisis estadístico en R y Python\n    \n    \n      3\n      Implementación de sistemas\n      Sistemas de laboratorio y biobanco, instalados y adoptados.\n      LabKeyOpenELISOpenSpecimen\n    \n  \n\n\n\n  \n    Herramientas\n    Plataformas con las que trabajamos\n    \n      REDCapODKLabKeyOpenELISOpenSpecimenR ShinyPower BIRPython\n    \n  \n\n\n\n  Cómo trabajamos\n  Un proceso simple\n  \n    1Consulta gratuita30 minutos para entender tu estudio, tus datos y tus objetivos.\n    2PropuestaAlcance, plazos y entregables claros.\n    3ImplementaciónConstruimos, probamos y documentamos junto a tu equipo.\n    4Capacitación y soporteTu equipo aprende a manejarlo por su cuenta.\n  \n\n\n\n  \n    \n      ¿Tienes un proyecto en mente?\n      Atendemos en todo el Perú y de forma remota.\n    \n    Contáctanos"
   },
   {
     "objectID": "es/services.html",

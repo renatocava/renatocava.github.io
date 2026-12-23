@@ -103,6 +103,10 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Services</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="../en/publications.html"> 
+<span class="menu-text">Publications</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link active" href="../en/about.html" aria-current="page"> 
 <span class="menu-text">About</span></a>
   </li>  
@@ -174,13 +178,12 @@ ul.task-list li input[type="checkbox"] {
 </section>
 
 <section class="td-section">
-  <div class="td-grid">
-    <!-- EDIT: write your bio here (then remove these comment marks)
+  <div class="td-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr))">
     <div class="td-card" style="grid-column: 1 / -1">
-      <h3>[Short bio]</h3>
-      <p>[Education, years of experience and the kind of institutions you have worked with.]</p>
+      <h3 class="anchored">Biology and statistics</h3>
+      <p>Bachelor of Science in Biology (Universidad Peruana Cayetano Heredia) and Master's in Applied Statistics (Universidad Nacional Agraria La Molina). Experience as a researcher at the Health Innovation Laboratory of Universidad Peruana Cayetano Heredia and as a lecturer at UPC and CIBERTEC. Co-author of articles on malaria, influenza and SARS-CoV-2 in <em>The Lancet Microbe</em>, <em>Communications Medicine</em>, <em>Malaria Journal</em> and <em>Frontiers in Medicine</em>.</p>
+      <a href="publications.html">See publications</a>
     </div>
-    -->
     <div class="td-card">
       <h3 class="anchored">Tresdes</h3>
       <p>Founded in 2018. The name stands for <strong>Data-Driven Discovery</strong>: helping health and research teams find answers in reliable data.</p>
@@ -195,6 +198,7 @@ ul.task-list li input[type="checkbox"] {
   <div class="td-btns">
     <a class="td-btn td-btn-dark" href="https://www.linkedin.com/in/renato-cava/">LinkedIn</a>
     <a class="td-btn td-btn-dark" href="https://github.com/renatocava">GitHub</a>
+    <a class="td-btn td-btn-dark" href="https://orcid.org/0000-0002-4456-7450">ORCID</a>
   </div>
 </section>
 
@@ -205,7 +209,7 @@ ul.task-list li input[type="checkbox"] {
 (function () {
   var path = window.location.pathname;
   var isEs = /\/es\//.test(path);
-  var labels = { "Home": "Inicio", "Services": "Servicios", "Projects": "Proyectos", "About": "Sobre mí", "Contact": "Contacto" };
+  var labels = { "Home": "Inicio", "Services": "Servicios", "Projects": "Proyectos", "Publications": "Publicaciones", "About": "Sobre mí", "Contact": "Contacto" };
 
   function swap(href, from, to) {
     return href.replace(new RegExp("(^|/)" + from + "/"), "$1" + to + "/");

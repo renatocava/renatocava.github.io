@@ -1,0 +1,48 @@
+---
+title: "Publicaciones"
+pagetitle: "Publicaciones · Tresdes"
+lang: es
+description: "Artículos revisados por pares sobre malaria, influenza y SARS-CoV-2 con Renato Cava como coautor."
+---
+
+```{=html}
+<section class="td-page-head">
+  <div class="td-section">
+    <span class="td-eyebrow">Publicaciones</span>
+    <h1>Publicaciones científicas</h1>
+    <p>Artículos revisados por pares sobre malaria, influenza y SARS-CoV-2 en los que Renato Cava es coautor.</p>
+  </div>
+</section>
+
+<section class="td-section">
+  <div class="td-grid" style="grid-template-columns: 1fr; margin-top: 0">
+    <div class="td-card">
+      <span class="td-eyebrow">Malaria Journal · 2026</span>
+      <h3 lang="en">Associations between weather and <em>Plasmodium vivax</em> malaria in an Amazonian elimination setting: a distributed lag analysis from 2017 to 2024</h3>
+      <p>Barratt Heitmann G, Wu X, Nguyen AT, … <strong>Cava R</strong>, … et al.</p>
+      <p><em>Malaria Journal</em>, 25, 325. <a href="https://doi.org/10.1186/s12936-026-06010-y">doi.org/10.1186/s12936-026-06010-y</a></p>
+    </div>
+    <div class="td-card">
+      <span class="td-eyebrow">Communications Medicine · 2026</span>
+      <h3 lang="en">Genomic epidemiology of SARS-CoV-2 in Peru from 2020 to 2024</h3>
+      <p>Sobkowiak B, Langdon A, Romero PE, … <strong>Cava Miller R</strong>, … et al.</p>
+      <p><em>Communications Medicine</em>, 6, 22. <a href="https://doi.org/10.1038/s43856-025-01273-z">doi.org/10.1038/s43856-025-01273-z</a></p>
+    </div>
+    <div class="td-card">
+      <span class="td-eyebrow">The Lancet Microbe · 2024</span>
+      <h3 lang="en">Influenza incidence, lineages, and vaccine effectiveness estimates in Lima, Peru, 2023</h3>
+      <p>Acevedo-Rodriguez JG, Zamudio C, Kojima N, … <strong>Cava R</strong>, … et al.</p>
+      <p><em>The Lancet Microbe</em>, 5(4), e308–e309. <a href="https://doi.org/10.1016/s2666-5247(23)00392-0">doi.org/10.1016/s2666-5247(23)00392-0</a></p>
+    </div>
+    <div class="td-card">
+      <span class="td-eyebrow">Frontiers in Medicine · 2021</span>
+      <h3 lang="en">Time-Varying Effects of Meteorological Variables on Malaria Epidemiology in the Context of Interrupted Control Efforts in the Amazon Rainforest, 2000–2017</h3>
+      <p>Carrasco-Escobar G, Qquellon J, Villa D, <strong>Cava R</strong>, et al.</p>
+      <p><em>Frontiers in Medicine</em>, 8, 721515. <a href="https://doi.org/10.3389/fmed.2021.721515">doi.org/10.3389/fmed.2021.721515</a></p>
+    </div>
+  </div>
+  <div class="td-btns">
+    <a class="td-btn td-btn-dark" href="https://orcid.org/0000-0002-4456-7450">Lista completa en ORCID</a>
+  </div>
+</section>
+```
